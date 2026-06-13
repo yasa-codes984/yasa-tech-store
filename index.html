@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YASA TECH STORE</title>
+
+
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+<body>
+
+
+<!-- Header -->
+<header class="header">
+
+    <h1 class="logo">YASA TECH</h1>
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search Products..."
+    >
+
+    <div class="header-right">
+
+        <button id="darkModeBtn">
+            🌙
+        </button>
+
+        <div id="cartCounter">
+            🛒 Cart (0)
+        </div>
+
+    </div>
+
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+
+    <h2>FUTURE OF GAMING</h2>
+
+    <p>
+        Build Your Ultimate Setup
+    </p>
+
+    <button class="shop-btn">
+        Shop Now
+    </button>
+
+</section>
+
+<!-- Filters -->
+<section class="filters">
+
+    <button id="allBtn">All</button>
+
+    <button id="accessoriesBtn">
+        Accessories
+    </button>
+
+    <button id="audioBtn">
+        Audio
+    </button>
+
+    <button id="displaysBtn">
+        Displays
+    </button>
+
+</section>
+
+<!-- Sort -->
+<div class="sort-container">
+
+    <select id="sortSelect">
+
+        <option value="default">
+            Sort Products
+        </option>
+
+        <option value="low">
+            Price Low To High
+        </option>
+
+        <option value="high">
+            Price High To Low
+        </option>
+
+        <option value="name">
+            Name A-Z
+        </option>
+
+    </select>
+
+</div>
+
+<!-- Products -->
+<section id="products">
+
+</section>
+
+<!-- Cart Sidebar -->
+<div id="cartSidebar">
+
+    <div class="cart-header">
+
+        <h2>Shopping Cart</h2>
+
+        <button id="closeCart">
+            ✖
+        </button>
+
+    </div>
+
+    <div id="cartItems">
+
+        <p id="emptyCart">
+            Cart Is Empty 🛒
+        </p>
+
+    </div>
+
+    <h3 id="totalPrice">
+        Total: $0
+    </h3>
+
+    <button id="clearCartBtn">
+        Clear Cart
+    </button>
+
+</div>
+
+<!-- Toast -->
+<div id="toast">
+    ✅ Product Added To Cart
+</div>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
